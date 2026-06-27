@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Arcadia — Gaming Platform</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <meta name="description" content="Arcadia — Discover & play trending games.">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container">
+      <a class="logo" href="#">
+        <svg viewBox="0 0 48 48" width="36" height="36" aria-hidden="true">
+          <defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#7b2ff7"/><stop offset="1" stop-color="#f107a3"/></linearGradient></defs>
+          <rect width="48" height="48" rx="10" fill="url(#g)"></rect>
+          <path d="M14 30 L24 14 L34 30 Z" fill="#fff" opacity="0.95"></path>
+        </svg>
+        <span>Arcadia</span>
+      </a>
+
+      <button class="menu-toggle" aria-expanded="false" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav-links">
+        <li><a href="#features">Features</a></li>
+        <li><a href="#games">Games</a></li>
+        <li><a href="#community">Community</a></li>
+        <li><a class="btn btn-ghost" href="#signup">Sign Up</a></li>
+      </ul>
+    </nav>
+
+    <div class="hero container">
+      <div class="hero-left">
+        <h1>Discover. Compete. Win.</h1>
+        <p class="lead">Dive into curated games, fast matchmaking, and vibrant community events. Play on desktop or mobile — join Arcadia and level up your game.</p>
+
+        <div class="hero-cta">
+          <a href="#games" class="btn btn-primary">Explore Games</a>
+          <a href="#signup" class="btn btn-outline">Create Account</a>
+        </div>
+
+        <div class="search-row">
+          <input id="search" placeholder="Search games, genres, players..." />
+          <button id="searchBtn" class="btn btn-search">Search</button>
+        </div>
+
+        <ul class="stats">
+          <li><strong>120+</strong><span>Games</span></li>
+          <li><strong>2M+</strong><span>Players</span></li>
+          <li><strong>150</strong><span>Tournaments</span></li>
+        </ul>
+      </div>
+
+      <div class="hero-right" aria-hidden="true">
+        <div class="device">
+          <!-- sample "game preview" card -->
+          <div class="game-preview">
+            <div class="ribbon">Trending</div>
+            <div class="game-thumb" style="background-image: linear-gradient(120deg,#f63a74,#7b2ff7);">
+              <div class="score">9.2</div>
+            </div>
+            <div class="game-info">
+              <h3>Neon Skies</h3>
+              <p>Fast-paced aerial shooter with competitive leaderboard.</p>
+              <div class="game-actions">
+                <button class="btn btn-small js-open-modal" data-game="Neon Skies">Play Demo</button>
+                <a class="link" href="#games">Details →</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="floating-shapes" aria-hidden="true">
+          <span class="shape s1"></span>
+          <span class="shape s2"></span>
+          <span class="shape s3"></span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="features" class="container features">
+      <h2 class="section-title">Platform Features</h2>
+      <div class="feature-grid">
+        <article class="feature">
+          <div class="icon">⚡</div>
+          <h3>Instant Matchmaking</h3>
+          <p>Find the right opponents in seconds and jump straight into ranked matches.</p>
+        </article>
+        <article class="feature">
+          <div class="icon">🏆</div>
+          <h3>Tournaments & Prizes</h3>
+          <p>Compete in weekly events and win exclusive rewards.</p>
+        </article>
+        <article class="feature">
+          <div class="icon">🎯</div>
+          <h3>Curated Game Hub</h3>
+          <p>Handpicked titles across genres — discover indie hits and AAA experiences.</p>
+        </article>
+        <article class="feature">
+          <div class="icon">💬</div>
+          <h3>Community & Clans</h3>
+          <p>Join guilds, chat in real-time, and organize events with your crew.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="games" class="container games">
+      <h2 class="section-title">Featured Games</h2>
+      <div class="game-grid" id="gameGrid">
+        <article class="game-card">
+          <div class="thumb" style="background-image: linear-gradient(135deg,#00c6ff,#0072ff);">
+            <div class="tag">New</div>
+          </div>
+          <div class="gc-body">
+            <h4>Cyber Rally</h4>
+            <p>High-speed racing with modular vehicles and crazy tracks.</p>
+            <div class="gc-actions">
+              <button class="btn btn-small js-open-modal" data-game="Cyber Rally">Play</button>
+              <span class="meta">Races • 4v4</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="game-card">
+          <div class="thumb" style="background-image: linear-gradient(135deg,#f12711,#f5af19);">
+            <div class="tag">Top</div>
+          </div>
+          <div class="gc-body">
+            <h4>Dungeon Pulse</h4>
+            <p>Co-op roguelike with evolving dungeons and rare loot.</p>
+            <div class="gc-actions">
+              <button class="btn btn-small js-open-modal" data-game="Dungeon Pulse">Play</button>
+              <span class="meta">Co-op • PvE</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="game-card">
+          <div class="thumb" style="background-image: linear-gradient(135deg,#7b2ff7,#f107a3);">
+            <div class="tag">Hot</div>
+          </div>
+          <div class="gc-body">
+            <h4>Neon Skies</h4>
+            <p>Fast-paced aerial shooter with competitive leaderboard.</p>
+            <div class="gc-actions">
+              <button class="btn btn-small js-open-modal" data-game="Neon Skies">Play</button>
+              <span class="meta">PvP • Ranked</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="community" class="container community">
+      <div class="community-inner">
+        <h2 class="section-title">Join the Community</h2>
+        <p>Connect with millions of players, form clans, and organize tournaments with built-in tools.</p>
+        <div class="community-cta">
+          <a href="#signup" class="btn btn-primary">Create Free Account</a>
+          <a href="#events" class="btn btn-outline">See Events</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="signup" class="container signup">
+      <h2 class="section-title">Get early access</h2>
+      <form id="signupForm" class="form-inline">
+        <input type="email" required placeholder="Enter your email" aria-label="Email" />
+        <button class="btn btn-primary" type="submit">Join Beta</button>
+      </form>
+      <p class="muted">We’ll only use your email for Arcadia updates and event invites.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <strong>Arcadia</strong>
+        <p>© <span id="year"></span> Arcadia Inc. All rights reserved.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#privacy">Privacy</a>
+        <a href="#terms">Terms</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Modal -->
+  <div id="modal" class="modal" aria-hidden="true" role="dialog" aria-labelledby="modalTitle">
+    <div class="modal-panel">
+      <button class="modal-close" aria-label="Close">✕</button>
+      <div class="modal-content">
+        <h3 id="modalTitle">Game Preview</h3>
+        <p id="modalDesc">Loading...</p>
+        <div class="modal-actions">
+          <button class="btn btn-primary">Play Now</button>
+          <button class="btn btn-outline js-close-modal">Close</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
